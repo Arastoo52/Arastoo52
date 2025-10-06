@@ -1,16 +1,25 @@
 ## Hi there 👋
+# 👋 Hi, I'm Arastoo!
 
-<!--
-**Arastoo52/Arastoo52** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 I'm an **Aspiring MERN Stack Developer**  
+🚀 Learning, building, and experimenting with web apps  
+🌱 Currently exploring: React, Node.js, Express & MongoDB  
+📫 Connect with me: [Email](mailto:syedarstoo59@gmail.com) | [X](https://x.com/syedarastoo4)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+- 💡 JavaScript | React | Node.js | Express | MongoDB  
+- 🧩 HTML | CSS | Tailwind | Git & GitHub  
+
+---
+
+### 📈 GitHub Stats
+![Arastoo's GitHub stats](https://github-readme-stats.vercel.app/api?username=syedarastoo4&show_icons=true&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=syedarastoo4&layout=compact&theme=tokyonight)
+
+---
+
+### 🌐 Socials
+🐦 [Follow me on X](https://x.com/syedarastoo4)
